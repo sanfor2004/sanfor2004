@@ -2,7 +2,7 @@
   <img src="./Sanfor2004.png" width="100%" alt="Ahmed Abdelaziz Hanafy - Software Engineer">
 </p>
 
-<h3 align="center">Product-Minded Software Engineer · Backend, APIs &amp; Automation</h3>
+<h3 align="center">Product-Minded Software Engineer (Systems, Backend, APIs and Automation)</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&pause=1000&color=FFFFFF&background=EE5712&center=true&vCenter=true&width=660&lines=Reliable+Backend+Services;Systems+%26+Infrastructure;APIs%2C+Integrations+%26+Automation;From+Idea+to+Deployment" alt="Systems and backend engineering specialties">
@@ -25,7 +25,7 @@ I'm Ahmed (Sanfor), a systems and backend engineer who builds reliable services,
 
 My hands-on background includes Linux, Docker, networking, cloud infrastructure, and production troubleshooting alongside backend development in Node.js, Python, PHP, and SQL.
 
-Right now I build backend systems and automation for clients, and I'm building **Zomzam**, my own product.
+Right now I build backend systems and automation for clients: lead routing, telephony, payments, and the pipelines that tie them together.
 
 ## Technical toolkit
 
@@ -70,6 +70,8 @@ Right now I build backend systems and automation for clients, and I'm building *
 
 ## Selected projects
 
+- **[BigDPP](https://github.com/sanfor2004/BigDPP)** — C++20 Discord operations bot (DPP, CMake, PostgreSQL) for moderation, diagnostics, scheduling and audit logging, with optional local LLM support via Ollama.
+- **[23 Design Patterns](https://github.com/sanfor2004/23-Design-Patterns)** — all 23 Gang of Four patterns with runnable C++20 examples, diagrams and trade-offs, in English, Egyptian Arabic, Italian and Chinese.
 - **[XGS](https://github.com/sanfor2004/XGS)** — Python reconnaissance and dorking utility for standard and onion websites; 60+ GitHub stars.
 - **[XCVE](https://github.com/sanfor2004/XCVE)** — Python security utility for fast CVE lookup and vulnerability research through CVE.MITRE.ORG.
 - **[php-hls-streamer](https://github.com/sanfor2004/php-hls-streamer)** — PHP and FFmpeg streaming backend that delivers browser-ready HLS playback.
