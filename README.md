@@ -2,7 +2,7 @@
   <img src="./Sanfor2004.png" width="100%" alt="Ahmed Abdelaziz Hanafy - Software Engineer">
 </p>
 
-<h3 align="center">Product-Minded Software Engineer (Systems, Backend, APIs and Automation)</h3>
+<h3 align="center">Software Engineer (Full Stack, Application Security, AI Security)</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&pause=1000&color=FFFFFF&background=EE5712&center=true&vCenter=true&width=660&lines=Reliable+Backend+Services;Systems+%26+Infrastructure;APIs%2C+Integrations+%26+Automation;From+Idea+to+Deployment" alt="Systems and backend engineering specialties">
@@ -21,11 +21,11 @@
 
 ## About me
 
-I'm Ahmed (Sanfor), a systems and backend engineer who builds reliable services, API integrations, automation workflows, and database-backed products. I work comfortably across the full path from an early idea to deployment, with a practical focus on performance, stability, and solving real production problems.
+I'm Ahmed (Sanfor), a software engineer from Alexandria, Egypt. I build web apps, APIs and automation, with a focus on application security, and I'm now moving into AI security.
 
-My hands-on background includes Linux, Docker, networking, cloud infrastructure, and production troubleshooting alongside backend development in Node.js, Python, PHP, and SQL.
+At Skylimit LLC I built a lead-generation platform from scratch: 5.4M+ leads, 53,000+ orders and $1.35M+ in revenue. I also built eRateApp, now used by 200+ schools.
 
-Right now I build backend systems and automation for clients: lead routing, telephony, payments, and the pipelines that tie them together.
+I started in cyber security, moved into full-stack development, and I'm now bringing the two together: software engineering and application security.
 
 ## Technical toolkit
 
